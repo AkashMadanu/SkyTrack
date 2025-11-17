@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F5F5F5</color>
+    <color name="colorAccent">#FF9800</color>
+    <color name="colorPrimary">#1976D2</color>
+    <color name="colorPrimaryDark">#1565C0</color>
+    <color name="error">#D32F2F</color>
+    <color name="statusActive">#4CAF50</color>
+    <color name="statusCancelled">#F44336</color>
+    <color name="statusDelayed">#FF9800</color>
+    <color name="statusLanded">#2196F3</color>
+    <color name="textHint">#999999</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#666666</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">SkyTrack</string>
+    <string name="app_subtitle">Real-Time Flight Status</string>
+    <string name="app_title">✈️ SkyTrack</string>
+    <string name="arrival_label">🛬 ARRIVAL</string>
+    <string name="departure_label">🛫 DEPARTURE</string>
+    <string name="examples">Examples: UA123, AA456, DL789</string>
+    <string name="flight_number_hint">Enter Flight Number</string>
+    <string name="gate_label">Gate: </string>
+    <string name="last_updated">Last updated: Just now</string>
+    <string name="search_button">CHECK FLIGHT STATUS</string>
+</resources>

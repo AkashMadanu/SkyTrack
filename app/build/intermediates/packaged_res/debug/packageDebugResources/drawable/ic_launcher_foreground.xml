@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Simple airplane icon - horizontal/flying position -->
+    <group
+        android:scaleX="0.65"
+        android:scaleY="0.65"
+        android:translateX="54"
+        android:translateY="54">
+        
+        <!-- Main body/fuselage -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M -35,0 L 25,0 L 30,5 L 25,10 L -35,10 Z" />
+        
+        <!-- Nose (front pointed part) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M 25,0 L 40,5 L 25,10 Z" />
+        
+        <!-- Left wing (top) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M -10,-5 L -10,-25 L 0,-20 L 0,-5 Z" />
+        
+        <!-- Right wing (bottom) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M -10,15 L -10,35 L 0,30 L 0,15 Z" />
+        
+        <!-- Tail wings -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M -30,0 L -40,5 L -30,10 Z" />
+        
+        <!-- Vertical tail fin -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M -25,0 L -35,-8 L -30,5 Z" />
+        
+        <!-- Windows -->
+        <path
+            android:fillColor="#0033A0"
+            android:pathData="M 10,3 L 15,3 L 15,7 L 10,7 Z" />
+        <path
+            android:fillColor="#0033A0"
+            android:pathData="M 0,3 L 5,3 L 5,7 L 0,7 Z" />
+        <path
+            android:fillColor="#0033A0"
+            android:pathData="M -10,3 L -5,3 L -5,7 L -10,7 Z" />
+        
+    </group>
+</vector>

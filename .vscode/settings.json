@@ -1,0 +1,15 @@
+{
+    "java.project.sourcePaths": [
+        "app/src/main/java"
+    ],
+    "java.project.outputPath": "app/build",
+    "java.project.referencedLibraries": [
+        "app/build/intermediates/javac/**/*.jar"
+    ],
+    "files.exclude": {
+        "**/.gradle": true,
+        "**/build": false,
+        "**/.idea": true
+    },
+    "java.configuration.updateBuildConfiguration": "automatic"
+}

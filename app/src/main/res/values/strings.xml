@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkyTrack</string>
+    <string name="flight_number_hint">Enter Flight Number</string>
+    <string name="search_button">CHECK FLIGHT STATUS</string>
+    <string name="app_title">✈️ SkyTrack</string>
+    <string name="app_subtitle">Real-Time Flight Status</string>
+    <string name="examples">Examples: UA123, AA456, DL789</string>
+    <string name="departure_label">🛫 DEPARTURE</string>
+    <string name="arrival_label">🛬 ARRIVAL</string>
+    <string name="gate_label">Gate: </string>
+    <string name="last_updated">Last updated: Just now</string>
+</resources>
